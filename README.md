@@ -155,7 +155,6 @@ MSG_STATUS_ONLINE="📊 Status: {state}{shutdown_suffix}\n👥 Players online: {
 
 ## Configuration notes
 
-- Never commit `.env` — it contains your bot token and AMP password. Only `.env.example` belongs in git.
 - `bot.py` reads `.env` from the same folder as the script. It supports UTF-8 and UTF-16 `.env` files.
 - The bot needs the Discord **Message Content** intent enabled in the Developer Portal.
 
@@ -188,9 +187,9 @@ WantedBy=multi-user.target
 Save with `Ctrl+O`, Enter, then `Ctrl+X`, and enable it:
 
 ```bash
-sudo systemctl daemon-reload
-sudo systemctl enable --now mc-discord-bot
-journalctl -u mc-discord-bot -n 30 --no-pager
+sudo systemctl daemon-reload # reloads a bot 
+sudo systemctl enable --now mc-discord-bot # enables the bot
+journalctl -u mc-discord-bot -n 30 --no-pager # shows the last 30 log lines from the mc-discord-bot
 ```
 
 Useful service commands:
