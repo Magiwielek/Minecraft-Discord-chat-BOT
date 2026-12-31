@@ -83,7 +83,7 @@ A small Discord bot that connects a Minecraft server managed by **AMP** to a Dis
    Or clone your GitHub repository directly on the server:
 
    ```bash
-   git clone https://github.com/YOUR_NAME/YOUR_REPO.git ~/mc-discord-bot
+   git clone https://github.com/Magiwielek/Minecraft-Discord-chat-BOT.git ~/mc-discord-bot
    ```
 
 4. On the server, create the virtual environment and install dependencies:
