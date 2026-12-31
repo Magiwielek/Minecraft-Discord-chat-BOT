@@ -2,6 +2,14 @@
 
 A small Discord bot that connects a Minecraft server managed by **AMP** to a Discord channel.
 
+## Compatibility
+
+- Minecraft Java Edition servers managed by AMP
+- Tested on Minecraft Java Edition 1.20.1 (Forge)
+- Should work on most Java versions that support `tellraw` and standard AMP console entries (roughly 1.12–1.20.4), but only 1.20.1 is tested
+- Not supported: Bedrock Edition
+- Newer versions (1.21+) are untested
+
 ## Features
 
 - `!status` — shows server state, players online, session runtime and idle shutdown countdown
