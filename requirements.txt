@@ -1,0 +1,7 @@
+discord.py>=2.5
+ampapi
+python-dotenv
+mcstatus
+requests
+aiohttp
+dataclass-wizard
