@@ -35,14 +35,17 @@ A small Discord bot that connects a Minecraft server managed by **AMP** to a Dis
 ⏳ !break - Delays turning off by 15 minutes
 ```
 ## Relay message example Discord
-Discord
+
 <img width="406" height="244" alt="Discord" src="https://github.com/user-attachments/assets/7ab16bcb-15be-45be-8f53-88f6a29f07c4" />
 
 ## Relay message example Minecraft
-Minecraft
+
 <img width="304" height="66" alt="Minecfraft" src="https://github.com/user-attachments/assets/0d168a6a-5eb9-4999-8266-e4a63df0c9b8" />
 
 - Relays Minecraft chat, joins/leaves, deaths, advancements and commands to Discord
+
+<img width="632" height="147" alt="image" src="https://github.com/user-attachments/assets/2e20c77f-f810-468b-a266-8a567bd70cae" />
+
 - Relays Discord messages into Minecraft chat as `[Discord]<name>message`
 - Uploads each Minecraft player's skin head as a Discord application emoji
 - Shows the server status as the bot's Discord activity status
