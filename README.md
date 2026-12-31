@@ -13,9 +13,28 @@ A small Discord bot that connects a Minecraft server managed by **AMP** to a Dis
 ## Features
 
 - `!status` — shows server state, players online, session runtime and idle shutdown countdown
+``` example
+📊 Status: 🟢 Online (till shutdown 29m 59s)
+👥 Players online: 0
+🕗 Runtime: 0s
+```
 - `!start` — starts the server (optionally limited to an admin role)
+```example
+▶️ Starting...
+🚀 Started
+```
 - `!break` — delays an idle shutdown by `BREAK_MINUTES`
+```   
+⏳ Shutdown delayed by 15 minutes.
+```
 - `!help` — shows the command menu
+``` example
+❓ !help
+📊 !status - Shows players online and session runtime
+▶️ !start - Starts the server
+⏳ !break - Delays turning off by 15 minutes
+```
+
 - Relays Minecraft chat, joins/leaves, deaths, advancements and commands to Discord
 - Relays Discord messages into Minecraft chat as `[Discord]<name>message`
 - Uploads each Minecraft player's skin head as a Discord application emoji
